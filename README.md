@@ -1,12 +1,12 @@
-# Ultrawav
+<h1 align="center">Ultrawav</h1>
 
-**English** · [简体中文](README_zh.md)
+<p align="center"><strong>Ultrasonic modulation and received signal analysis</strong></p>
 
-Research code for the Ultrawav paper. Follow an ultrasonic signal from modulation and transmission to the analysis of a recorded waveform.
-
-[Main MATLAB notebook](ultrawav.mlx)　·　[Signal examples](send/)　·　[Recordings](audio/)　·　[Python receiver](receive_data/)
+<p align="center"><strong>English</strong> · <a href="README_zh.md">简体中文</a> &nbsp; &nbsp; <a href="ultrawav.mlx">Main MATLAB notebook</a> &nbsp;·&nbsp; <a href="send/">Signal examples</a> &nbsp;·&nbsp; <a href="audio/">Recordings</a> &nbsp;·&nbsp; <a href="receive_data/">Python receiver</a></p>
 
 [![Eight spectral peaks of the archived transmit signal](docs/spectrum.svg)](send/multi8a.txt)
+
+<p align="center"><em>Spectrum of the recorded transmit sequence in multi8a.txt at 48 kHz.</em></p>
 
 ## Explore an existing recording
 

@@ -1,12 +1,12 @@
-# Ultrawav
+<h1 align="center">Ultrawav</h1>
 
-[English](README.md) · **简体中文**
+<p align="center"><strong>超声信号调制与接收分析</strong></p>
 
-Ultrawav 论文配套代码，覆盖超声信号调制、发送、接收与录音分析。
-
-[MATLAB 主程序](ultrawav.mlx)　·　[信号示例](send/)　·　[录音样例](audio/)　·　[Python 接收端](receive_data/)
+<p align="center"><a href="README.md">English</a> · <strong>简体中文</strong> &nbsp; &nbsp; <a href="ultrawav.mlx">MATLAB 主程序</a> &nbsp;·&nbsp; <a href="send/">信号示例</a> &nbsp;·&nbsp; <a href="audio/">录音样例</a> &nbsp;·&nbsp; <a href="receive_data/">Python 接收端</a></p>
 
 [![归档发送信号的八个频谱峰值](docs/spectrum.svg)](send/multi8a.txt)
+
+<p align="center"><em>仓库内 multi8a.txt 发送序列的频谱，采样率为 48 kHz。</em></p>
 
 ## 从现有录音开始
 
