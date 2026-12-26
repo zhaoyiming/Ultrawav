@@ -10,7 +10,7 @@
 
 ## 从现有录音开始
 
-在 MATLAB 实时编辑器中打开 [ultrawav.mlx](ultrawav.mlx)，将两处 `paper/google2/` 改为 [audio/google2/](audio/google2/)，把 [interface/](interface/) 加入 MATLAB 搜索路径后再分节运行。可从 [analysis_single.mlx](analysis_single.mlx) 查看单个样例，另见 [analysis_tifs.mlx](analysis_tifs.mlx)。
+在仓库根目录运行 `addpath("interface")`，再用 MATLAB 实时编辑器打开 [ultrawav.mlx](ultrawav.mlx)。两段录音均来自 [audio/google2/](audio/google2/)。另见 [analysis_single.mlx](analysis_single.mlx) 及 [analysis_tifs.mlx](analysis_tifs.mlx)。
 
 | 阶段 | 入口 |
 | --- | --- |

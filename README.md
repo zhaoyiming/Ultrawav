@@ -10,7 +10,7 @@
 
 ## Explore an existing recording
 
-Open [ultrawav.mlx](ultrawav.mlx) in MATLAB Live Editor. Change the two `paper/google2/` paths to [audio/google2/](audio/google2/) and add [interface/](interface/) to your MATLAB path before running individual sections. Use [analysis_single.mlx](analysis_single.mlx) to inspect a single example and [analysis_tifs.mlx](analysis_tifs.mlx) for the companion analysis.
+Run [ultrawav.mlx](ultrawav.mlx) from the repository root in MATLAB Live Editor. Run `addpath("interface")` first. Both recording paths now use [audio/google2/](audio/google2/). See [analysis_single.mlx](analysis_single.mlx) and [analysis_tifs.mlx](analysis_tifs.mlx) for further analysis.
 
 | Stage | Entry points |
 | --- | --- |
